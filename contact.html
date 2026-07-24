@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Mara Apartments</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="logo" href="index.html"><span>Mara</span> Apartments</a>
+            <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="apartments.html">Apartments</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="wrapper">
+            <p class="eyebrow">Contact us</p>
+            <h1>We would love to help you find your next home.</h1>
+            <p>Reach out for a viewing, pricing details or general info.</p>
+        </div>
+    </section>
+
+    <section class="page-content">
+        <div class="contact-card">
+            <div>
+                <h2>Get in touch</h2>
+                <p>📍 Kampala, Uganda</p>
+                <p>📞 +256 709 518 860</p>
+                <p>✉ maraapartments@gmail.com</p>
+            </div>
+            <form id="contact-form" class="contact-form">
+                <input type="text" name="name" placeholder="Your name" required>
+                <input type="email" name="email" placeholder="Email address" required>
+                <input type="tel" name="phone" placeholder="Phone number" required>
+                <textarea name="message" placeholder="Your message"></textarea>
+                <button type="submit">Send inquiry</button>
+                <p id="form-status" class="status-message" aria-live="polite"></p>
+            </form>
+        </div>
+
+        <div class="contact-card booking-card">
+            <div>
+                <h2>Book a viewing</h2>
+                <p>Select an apartment and choose your preferred date for a visit.</p>
+            </div>
+            <form id="booking-form" class="contact-form">
+                <select name="apartment" required>
+                    <option value="">Choose apartment</option>
+                    <option value="Studio Apartment">Studio Apartment</option>
+                    <option value="One Bedroom Apartment">One Bedroom Apartment</option>
+                    <option value="Luxury Suite">Luxury Suite</option>
+                </select>
+                <input type="text" name="name" placeholder="Your name" required>
+                <input type="email" name="email" placeholder="Email address" required>
+                <input type="tel" name="phone" placeholder="Phone number" required>
+                <input type="date" name="date" required>
+                <button type="submit">Submit booking request</button>
+                <p id="booking-status" class="status-message" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

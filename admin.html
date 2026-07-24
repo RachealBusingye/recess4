@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Mara Apartments</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="logo" href="index.html"><span>Mara</span> Apartments</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="wrapper">
+            <p class="eyebrow">Admin view</p>
+            <h1>See all inquiries and booking requests.</h1>
+        </div>
+    </section>
+
+    <section class="page-content">
+        <h2>Inquiries</h2>
+        <div id="inquiries-list" class="card-grid"></div>
+
+        <h2 style="margin-top: 2rem;">Bookings</h2>
+        <div id="bookings-list" class="card-grid"></div>
+    </section>
+
+    <script>
+        function getStoredData(key) {
+            try {
+                return JSON.parse(localStorage.getItem(key) || '[]');
+            } catch (error) {
+                return [];
+            }
+        }
+
+        function renderList(containerId, data, type) {
+            const container = document.getElementById(containerId);
+            if (!container) return;
+
+            if (!data.length) {
+                container.innerHTML = '<p>No ' + type + ' yet.</p>';
+                return;
+            }
+
+            container.innerHTML = data.map((item) => `
+                <article class="property-card">
+                    <div class="card-body">
+                        <h3>${item.name || 'Guest'}</h3>
+                        <p><strong>Email:</strong> ${item.email || '-'}</p>
+                        <p><strong>Phone:</strong> ${item.phone || '-'}</p>
+                        ${item.message ? `<p><strong>Message:</strong> ${item.message}</p>` : ''}
+                        ${item.apartment ? `<p><strong>Apartment:</strong> ${item.apartment}</p>` : ''}
+                        ${item.date ? `<p><strong>Date:</strong> ${item.date}</p>` : ''}
+                        <p><small>${new Date(item.createdAt || Date.now()).toLocaleString()}</small></p>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderList('inquiries-list', getStoredData('mara-inquiries'), 'inquiries');
+            renderList('bookings-list', getStoredData('mara-bookings'), 'bookings');
+        });
+    </script>
+</body>
+</html>

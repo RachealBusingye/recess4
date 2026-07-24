@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Mara Apartments</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="logo" href="index.html"><span>Mara</span> Apartments</a>
+            <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="apartments.html">Apartments</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="wrapper">
+            <p class="eyebrow">Photo gallery</p>
+            <h1>Explore the spaces and details that make Mara Apartments special.</h1>
+        </div>
+    </section>
+
+    <section class="page-content">
+        <div class="gallery-grid">
+            <img src="images/room1.jpg" alt="Apartment interior" class="gallery-image">
+            <img src="images/room2.jpg" alt="Apartment interior" class="gallery-image">
+            <img src="images/room3.jpg" alt="Apartment interior" class="gallery-image">
+            <img src="images/room4.jpg" alt="Apartment exterior" class="gallery-image">
+            <img src="apart1.jpg" alt="Apartment view" class="gallery-image">
+            <img src="apart2.jpg" alt="Apartment view" class="gallery-image">
+        </div>
+        <div id="lightbox" class="lightbox" aria-hidden="true">
+            <button class="lightbox-close" aria-label="Close preview">×</button>
+            <img id="lightbox-image" src="" alt="Preview">
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

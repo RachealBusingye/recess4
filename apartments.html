@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartments | Mara Apartments</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="logo" href="index.html"><span>Mara</span> Apartments</a>
+            <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="apartments.html">Apartments</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="wrapper">
+            <p class="eyebrow">Available residences</p>
+            <h1>Browse our current apartment offerings.</h1>
+            <p>Choose a space that matches your budget, lifestyle and preferred size.</p>
+        </div>
+    </section>
+
+    <section class="page-content">
+        <div class="filter-bar">
+            <label>
+                Price range
+                <select id="price-filter">
+                    <option value="all">All prices</option>
+                    <option value="under-700">Under UGX 700,000</option>
+                    <option value="700-1000">UGX 700,000 - 1,000,000</option>
+                    <option value="above-1000">Above UGX 1,000,000</option>
+                </select>
+            </label>
+            <label>
+                Bedrooms
+                <select id="bedroom-filter">
+                    <option value="all">Any</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                </select>
+            </label>
+            <label>
+                Availability
+                <select id="availability-filter">
+                    <option value="all">Any</option>
+                    <option value="available">Available</option>
+                    <option value="reserved">Reserved</option>
+                </select>
+            </label>
+        </div>
+        <div id="apartment-list" class="card-grid"></div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h3>Mara Apartments</h3>
+                <p>Comfortable, modern homes designed for better living.</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>📍 Kampala, Uganda</p>
+                <p>📞 +256 709 518 860</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
